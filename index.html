@@ -25,7 +25,9 @@ h1{margin:36px 0 10px;color:var(--lacivert);font-size:clamp(1.9rem,1.2rem + 2.4v
 .kart img{display:block;width:100%;height:auto;aspect-ratio:16/10;object-fit:cover;object-position:top;border-bottom:1px solid var(--cizgi)}
 .kart__icerik{display:flex;flex-direction:column;gap:12px;padding:20px 22px 22px;flex:1}
 .kart__no{font-size:.8125rem;font-weight:600;color:var(--altin-koyu)}
-.kart h2{margin:0;color:var(--lacivert);font-size:1.3rem;line-height:1.25;font-weight:600}
+.kart h2,.kart h3{margin:0;color:var(--lacivert);font-size:1.3rem;line-height:1.25;font-weight:600}
+.bolum{margin:12px 0 10px;color:var(--lacivert);font-size:clamp(1.5rem,1.1rem + 1.2vw,2.1rem);line-height:1.2;font-weight:600;letter-spacing:-.01em}
+.kartlar--uc{grid-template-columns:repeat(3,minmax(0,1fr))}
 .kart p{margin:0;font-size:.9375rem}
 .dugme{display:inline-flex;align-items:center;justify-content:center;gap:8px;margin-top:auto;min-height:46px;padding:10px 18px;border-radius:999px;background:var(--lacivert);color:#fff;text-decoration:none;font-weight:600;transition:background-color .2s}
 .dugme:hover{background:#1E3245}
@@ -49,8 +51,8 @@ h1{margin:36px 0 10px;color:var(--lacivert);font-size:clamp(1.9rem,1.2rem + 2.4v
 <body>
 <header class="sar"><img src="demo/assets/img/logo.svg" alt="SmileGroup" width="180" height="36"></header>
 <main class="sar">
-  <h1>Almanca satış sayfası: dokuz tasarım önerisi</h1>
-  <p class="giris">Almanya'dan gelecek hastalar için hazırlanan reklam sayfası. Dokuz ayrı tasarım var. İlk dördü implant, All-on-4 ve veneer reklamlarına göre içeriğini değiştirir.</p>
+  <h1>Almanca ve İngilizce satış sayfası: dokuz tasarım önerisi</h1>
+  <p class="giris">Almanya'dan gelecek hastalar için hazırlanan reklam sayfası. Dokuz ayrı tasarım var. İlk dördü implant, All-on-4 ve veneer reklamlarına göre içeriğini değiştirir. Seçilen Demo 7, 8 ve 9'un İngilizce sürümleri en altta.</p>
   <div class="kartlar">
     <article class="kart">
       <a href="demo/" aria-label="Demo 1'i aç"><img src="onizleme/demo-1.webp" alt="Demo 1 açılış ekranı" width="960" height="600"></a>
@@ -135,6 +137,37 @@ h1{margin:36px 0 10px;color:var(--lacivert);font-size:clamp(1.9rem,1.2rem + 2.4v
         <h2>Fotoğraflı ve adım adım</h2>
         <p>Tam ekran klinik fotoğrafıyla açılış, hemen altında 3 adımlı hızlı plan. Fiyat kartları, filtrelenebilir önce-sonra galerisi, havalimanından kontrollere kadar yolculuk, ekip ve telefonda alt çubuk.</p>
         <a class="dugme" href="demo-9/">Demoyu aç</a>
+      </div>
+    </article>
+  </div>
+  <h2 class="bolum" id="ingilizce">İngilizce sürümler</h2>
+  <p class="giris">Seçilen Demo 7, 8 ve 9'un İngilizceleri. Tasarım ve fotoğraflar aynı; Almanya fiyat karşılaştırması bu sürümlerde yok.</p>
+  <div class="kartlar kartlar--uc">
+    <article class="kart">
+      <a href="demo-7-en/" aria-label="Demo 7'nin İngilizce sürümünü aç"><img src="onizleme/demo-7-en.webp" alt="Demo 7 İngilizce açılış ekranı" width="960" height="600"></a>
+      <div class="kart__icerik">
+        <span class="kart__no">Demo 7 · İngilizce</span>
+        <h3>Modern ve hareketli</h3>
+        <p>Kayan ekip ve hasta fotoğrafları, S-M-I-L-E yolculuğu (Send, Measure, Implant, Lab, Enjoy), fiyatlı tedavi kartları ve önce-sonra.</p>
+        <a class="dugme" href="demo-7-en/">Demoyu aç</a>
+      </div>
+    </article>
+    <article class="kart">
+      <a href="demo-8-en/" aria-label="Demo 8'in İngilizce sürümünü aç"><img src="onizleme/demo-8-en.webp" alt="Demo 8 İngilizce açılış ekranı" width="960" height="600"></a>
+      <div class="kart__icerik">
+        <span class="kart__no">Demo 8 · İngilizce</span>
+        <h3>Sakin ve editoryal</h3>
+        <p>Kemerli portreli giriş, menü gibi fiyat listesi, vaka listesiyle önce-sonra, ekip, hasta hikâyeleri ve dosya yüklemeli form.</p>
+        <a class="dugme" href="demo-8-en/">Demoyu aç</a>
+      </div>
+    </article>
+    <article class="kart">
+      <a href="demo-9-en/" aria-label="Demo 9'un İngilizce sürümünü aç"><img src="onizleme/demo-9-en.webp" alt="Demo 9 İngilizce açılış ekranı" width="960" height="600"></a>
+      <div class="kart__icerik">
+        <span class="kart__no">Demo 9 · İngilizce</span>
+        <h3>Fotoğraflı ve adım adım</h3>
+        <p>Tam ekran fotoğraflı giriş, 3 adımlı hızlı plan, fiyat kartları, filtrelenebilir önce-sonra galerisi ve telefonda alt çubuk.</p>
+        <a class="dugme" href="demo-9-en/">Demoyu aç</a>
       </div>
     </article>
   </div>
