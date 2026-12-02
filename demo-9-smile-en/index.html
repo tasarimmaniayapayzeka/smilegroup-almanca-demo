@@ -629,12 +629,12 @@ button,input,select{font:inherit}
 
   // Kullanıcı isteği (5 Kas): Yasin önde, Arda ikinci. Unvanlar 29 Kas kararına göre (Dt. / Dr. / Spec. Dr.)
   const AERZTE = [
-    { slug: 'dr-yasin-gokcegozoglu', name: 'Dt. Yasin Gökcegözoğlu', rolle: 'Aesthetic dentistry and Smile Design, 20 years of experience' },
-    { slug: 'dr-arda-oztan', name: 'Dr. Arda Öztan', rolle: 'Oral and maxillofacial surgeon' },
-    { slug: 'dr-cemile-uysal', name: 'Spec. Dr. Cemile Uysal', rolle: 'Specialist in orthodontics' },
-    { slug: 'dr-kadir-can-sakur', name: 'Dt. Kadir Can Sakur', rolle: 'Zirconia crowns and veneers' },
-    { slug: 'dr-ihsan-erik', name: 'Dr. İhsan Erik', rolle: 'Aesthetic and restorative dentistry' },
-    { slug: 'dr-zeynep-nas', name: 'Dt. Zeynep Nas', rolle: 'Aesthetics, composite bonding and veneers' }
+    { slug: 'yasin-gokcegozoglu', name: 'Dt. Yasin Gökcegözoğlu', rolle: 'Aesthetic dentistry and Smile Design, 20 years of experience' },
+    { slug: 'arda-oztan', name: 'Dr. Arda Öztan', rolle: 'Oral and maxillofacial surgeon' },
+    { slug: 'cemile-uysal', name: 'Spec. Dr. Cemile Uysal', rolle: 'Specialist in orthodontics' },
+    { slug: 'kadir-can-sakur', name: 'Dt. Kadir Can Sakur', rolle: 'Zirconia crowns and veneers' },
+    { slug: 'ihsan-erik', name: 'Dr. İhsan Erik', rolle: 'Aesthetic and restorative dentistry' },
+    { slug: 'zeynep-nas', name: 'Dt. Zeynep Nas', rolle: 'Aesthetics, composite bonding and veneers' }
   ];
 
   /* ===== Yardımcılar ===== */
@@ -720,7 +720,7 @@ button,input,select{font:inherit}
   $('#stimmen').innerHTML = STIMMEN.map(s => `<figure class="stimme">${sterne}<blockquote>“${esc(s.text)}”</blockquote><figcaption><b>${esc(s.name)}</b>, Google review, translated from Turkish</figcaption></figure>`).join('');
 
   /* ===== Ekip ===== */
-  $('#aerzte').innerHTML = AERZTE.map(a => `<li class="arzt ein"><img src="${D}arzt-${a.slug}.jpg" alt="${esc(a.name)}" width="560" height="700" loading="lazy" decoding="async"><div><h3>${esc(a.name)}</h3><p>${esc(a.rolle)}</p></div></li>`).join('');
+  $('#aerzte').innerHTML = AERZTE.map(a => `<li class="arzt ein"><img src="${D}team-${a.slug}.jpg" alt="${esc(a.name)}" width="560" height="700" loading="lazy" decoding="async"><div><h3>${esc(a.name)}</h3><p>${esc(a.rolle)}</p></div></li>`).join('');
 
   /* ===== Sakin beliriş (bir kez) ===== */
   const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('da'); io.unobserve(e.target); } }), { rootMargin: '0px 0px -8% 0px' });
